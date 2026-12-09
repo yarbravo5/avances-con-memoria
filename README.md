@@ -32,10 +32,10 @@ Con Git y Python 3 instalados:
 ```bash
 git clone https://github.com/yarbravo5/avances-con-memoria.git
 cd avances-con-memoria
-python -m http.server 8000
+python3 -m http.server 8000
 ```
 
-Abre <http://localhost:8000/>. GitHub Pages publica desde la raíz de la rama principal, sin compilación.
+Abre <http://localhost:8000/>. En Windows también puedes usar `py -m http.server 8000`. GitHub Pages publica desde la raíz de la rama principal, sin compilación. La [guía técnica](docs/ARQUITECTURA.md) explica las decisiones y alternativas, cómo agregar contenido, qué comprobar antes de publicar y cómo mantener el historial.
 
 ## Evolución del proyecto
 
